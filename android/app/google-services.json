@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610616870967",
+    "project_id": "todoapp-o6wcma",
+    "storage_bucket": "todoapp-o6wcma.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610616870967:android:c5db46310d5e7c6c8217b2",
+        "android_client_info": {
+          "package_name": "com.mycompany.todoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQfZijE7cYkwFUQqfV96d_INC_qWdZ6A0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
